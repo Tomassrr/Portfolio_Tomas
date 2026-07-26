@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>Portfolio T.S</title>
+</head>
+<body>
+
+    <div class="container-header">
+        <header>
+            <div class="logo">
+                <a href="#">Tomas S.R</a>
+            </div>
+            <nav id="nav">
+                <ul>
+                    <li><a href="#inicio" onclick="seleccionar()">Inicio</a></li>
+                    <li><a href="#sobremi" onclick="seleccionar()">Sobre Mi</a></li>
+                    <li><a href="#skills" onclick="seleccionar()">Skills</a></li>
+                    <li><a href="#curriculum" onclick="seleccionar()">Curriculum</a></li>
+                    <li><a href="#portfolio" onclick="seleccionar()">Portfolio</a></li>
+                    <li><a href="#contacto" onclick="seleccionar()">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="nav-responsive" onclick="mostrarOcultarMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </header>
+    </div>
+
+    <section id="inicio" class="inicio">
+        <div class="container-banner">
+            <div class="container-img">
+                <img class="Fto_prime" src="fotos/FOTOP.jpg" alt="Tomas S.R">
+            </div>
+            <h1>Tomas Sarmiento Rivera</h1>
+            <h2>Futuro Ingeniero de Software - Aprendiz Sena</h2>
+            <div class="redes">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobremi" class="sobremi">
+        <div class="container-section">
+            <h2>Sobre Mí</h2>
+            <p><span>Hola, soy Tomas.</span> Un futuro desarollador de paginas web.</p>
+            
+            <div class="fila">
+                <div class="col">
+                    <h3>Datos Personales</h3>
+                    <ul>
+                        <li><strong>Cumpleaños</strong> 10-04-1986</li>
+                        <li><strong>Teléfono</strong> +57 305 409 5989</li>
+                        <li><strong>Email</strong> Tomassrr@gmail.com</li>
+                        <li><strong>Website</strong> www.Tomas_s.r.dev</li>
+                        <li><strong>Dirección</strong> Garzón, Huila, Colombia</li>
+                        <li><strong>Cargo</strong> Aprendiz</li>
+                    </ul>
+                </div>
+                <div class="col">
+                    <h3>Intereses</h3>
+                    <div class="container-intereses">
+                        <div class="interes"><i class="fa-solid fa-gamepad"></i><span>Juegos</span></div>
+                        <div class="interes"><i class="fa-solid fa-headphones"></i><span>Música</span></div>
+                        <div class="interes"><i class="fa-solid fa-film"></i><span>Películas</span></div>
+                        <div class="interes"><i class="fa-solid fa-book"></i><span>Libros</span></div>
+                        <div class="interes"><i class="fa-solid fa-camera-retro"></i><span>Fotografía</span></div>
+                        <div class="interes"><i class="fa-solid fa-laptop"></i><span>Tecnología</span></div>
+                        <div class="interes"><i class="fa-solid fa-bicycle"></i><span>Deporte</span></div>
+                        <div class="interes"><i class="fa-solid fa-plane"></i><span>Viajar</span></div>
+                    </div>
+                </div>
+            </div>
+            <button>Descargar CV <i class="fa-solid fa-download"></i><span class="overlay"></span></button>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container-section">
+            <h2>Skills</h2>
+            <div class="fila">
+                <div class="col">
+                    <h3>Technical Skills</h3>
+                    <div class="skill">
+                        <span>Javascript</span>
+                        <div class="barra-skill">
+                            <div class="progreso javascript"><span>15%</span></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>HTML & CSS</span>
+                        <div class="barra-skill">
+                            <div class="progreso htmlcss"><span>29%</span></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Photoshop</span>
+                        <div class="barra-skill">
+                            <div class="progreso photoshop"><span>50%</span></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Wordpress</span>
+                        <div class="barra-skill">
+                            <div class="progreso wordpress"><span>30%</span></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>React</span>
+                        <div class="barra-skill">
+                            <div class="progreso react"><span>8%</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <h3>Professional Skills</h3>
+                    <div class="skill">
+                        <span>Comunicación</span>
+                        <div class="barra-skill">
+                            <div class="progreso comunicacion"><span>80%</span></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Trabajo en Equipo</span>
+                        <div class="barra-skill">
+                            <div class="progreso equipo"><span>90%</span></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Creatividad</span>
+                        <div class="barra-skill">
+                            <div class="progreso creatividad"><span>80%</span></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Dedicación</span>
+                        <div class="barra-skill">
+                            <div class="progreso dedicacion"><span>60%</span></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Project Management</span>
+                        <div class="barra-skill">
+                            <div class="progreso proyect"><span>50%</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="curriculum" class="curriculum">
+        <div class="container-section">
+            <h2>Curriculum</h2>
+            <div class="fila">
+                <div class="col izquierda">
+                    <h3>Educación</h3>
+                    <div class="item izq">
+                        <h4>Bachiller</h4>
+                        <span class="casa">Colegio Estudiantil Simon Bolivar</span>
+                        <span class="fecha">2019 - 2024</span>
+                        <p>LEMA: SABER, PENSAR, ACTUAR.</p>
+                        <div class="conectori"><div class="circuloi"></div></div>
+                    </div>
+                    <div class="item izq">
+                        <h4>Curso corto de Word/Exel</h4>
+                        <span class="casa">Servicio Nacional de Aprendizaje SENA</span>
+                        <span class="fecha">2025</span>
+                        <p>competencias técnicas en el manejo de herramientas ofimáticas como Microsoft Word y Excel. Se incluyen habilidades para la gestión, procesamiento y estructuración de información administrativa.</p>
+                        <div class="conectori"><div class="circuloi"></div></div>
+                    </div>
+                    <div class="item izq">
+                        <h4>Analisis y Desarrollo de Software -- En proceso</h4>
+                        <span class="casa">Servicio Nacional de Aprendizaje SENA</span>
+                        <span class="fecha">2025 - 2027</span>
+                        <p> En proceso de acabar su formacion  con conocimientos de documentacion, HTML, CSS , Javascript, y bases de datos</p>
+                        <div class="conectori"><div class="circuloi"></div></div>
+                    </div>
+                </div>
+                <div class="col derecha">
+                    <h3>Experiencia de trabajo</h3>
+                    <div class="item der">
+                        <h4>Nada de Experiencia</h4>
+                        
+                        <span class="fecha">0000 - 0000</span>
+                        <p>Aun no he entrado al mundo laboral pero proximamente...</p>
+                        <div class="conectord"><div class="circulod"></div></div>
+                    </div>
+                    <div class="item der">
+                        <h4>Nada de Experiencia</h4>
+                        
+                        <span class="fecha">0000 - 0000</span>
+                        <p>Aun no he entrado al mundo laboral pero proximamente...</p>
+                        <div class="conectord"><div class="circulod"></div></div>
+                    </div>
+                    <div class="item der">
+                        <h4>Nada de Experiencia</h4>
+                        <span class="casa">Nombre compañía</span>
+                        <span class="fecha">0000 - 0000</span>
+                        <p>Aun no he entrado al mundo laboral pero proximamente...</p>
+                        <div class="conectord"><div class="circulod"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="container-section">
+            <h2>Ejercicios DOOM</h2>
+            <div class="galeria">
+
+                <div class="proyecto">
+                    <img src="fotos_doom/doom004.png" class="img_doom" alt="">
+                    <a href="TRABAJO_TOMAS/BATERIA-SONIDO-HECTOR/index.html" target="_blank">
+                        <div class="overlay">
+                            <h3>Bateria</h3>
+                            <p>DOOM 4</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <img src="fotos_doom/doom005.png" class="img_doom" alt="">
+                    <a href="TRABAJO_TOMAS/CALCULADORA_HECTOR/index.html" target="_blank">
+                        <div class="overlay">
+                            <h3>Calculadora</h3>
+                            <p>DOOM 5</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <img src="fotos_doom/doom006.png" class="img_doom" alt="">
+                    <a href="TRABAJO_TOMAS/CRONOMETRO_HECTOR/index.html" target="_blank">
+                        <div class="overlay">
+                            <h3>cronometro</h3>
+                            <p>DOOM 6</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <img src="fotos_doom/doom007.png" class="img_doom" alt="">
+                    <a href="TRABAJO_TOMAS/CURSOR_ANIMADO_HECTOR/index.html" target="_blank">
+                        <div class="overlay">
+                            <h3>cursor animado</h3>
+                            <p>DOOM 7</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <img src="fotos_doom/doom008.png" class="img_doom" alt="">
+                    <a href="TRABAJO_TOMAS/DOOM-CARRO/index.html" target="_blank">
+                        <div class="overlay">
+                            <h3>carro</h3>
+                            <p>DOOM 8</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <img src="fotos_doom/doom009.png" class="img_doom" alt="">
+                    <a href="TRABAJO_TOMAS/DOOM_MENSAJE_HECTOR/index.html" target="_blank">
+                        <div class="overlay">
+                            <h3>mensaje</h3>
+                            <p>DOOM 9</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <img src="fotos_doom/doom010.png" class="img_doom" alt="">
+                    <a href="TRABAJO_TOMAS/GALERIA-ROTATIVA-IMG-HECTOR/index.html" target="_blank">
+                        <div class="overlay">
+                            <h3>galeria rotativa</h3>
+                            <p>DOOM 10</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <img src="fotos_doom/doom011.png" class="img_doom" alt="">
+                    <a href="TRABAJO_TOMAS/GALERIA_IMAGENES_HECTOR/index.html" target="_blank">
+                        <div class="overlay">
+                            <h3>galeria imaganes</h3>
+                            <p>DOOM 11</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="proyecto">
+                    <img src="fotos_doom/doom012.png" class="img_doom" alt="">
+                    <a href="TRABAJO_TOMAS/LISTA_HECTOR/index.html" target="_blank">
+                        <div class="overlay">
+                            <h3>lista</h3>
+                            <p>DOOM 12</p>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+        <div class="container-section">
+            <h2>Contacto</h2>
+            <div class="fila">
+                <div class="col">
+                    <input type="text" placeholder="Tu Nombre">
+                    <input type="text" placeholder="Número Telefónico">
+                    <input type="text" placeholder="Dirección Email">
+                    <input type="text" placeholder="Tema">
+                    <textarea cols="30" rows="10" placeholder="Mensaje"></textarea>
+                    <button>Enviar Mensaje <i class="fa-solid fa-paper-plane"></i><span class="overlay"></span></button>
+                </div>
+                <div class="col">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d19622.91831935683!2d-75.62439644581693!3d2.199569032844536!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1ses!2sco!4v1783734941992!5m2!1ses!2sco" class="img_contacto_mapa" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    <div class="info">
+                        <ul>
+                            <li><i class="fa-solid fa-location-dot"></i> Garzón, Huila, Colombia</li>
+                            <li><i class="fa-solid fa-mobile-screen"></i> +57 305 409 5989</li>
+                            <li><i class="fa-solid fa-envelope"></i> Tomassrr@gmail.com</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <a href="#inicio" class="arriba"><i class="fa-solid fa-angles-up"></i></a>
+        <div class="redes">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+    </footer>
+
+    <script src="JAVA/java.js"></script>
+</body>
+</html>

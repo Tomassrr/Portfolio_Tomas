@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+body {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(125deg, rgb(0, 60, 255), rgb(21, 255, 0));
+}
+
+.contenedor {
+    background-color: aliceblue;
+    height: 500px;
+    width: 750px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+.content_input {
+    position: relative;
+    width: 600px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.content.lista {
+    display: flex;
+
+}
+
+.title {
+    align-items: center;
+    justify-content: center;
+    font-size: 52px;
+    font-weight: bold;
+    margin-bottom: -30px;
+}
+
+.input {
+    padding: 20px 20px;
+    min-width: 100%;
+    font-size: 20px;
+    letter-spacing: 2px;
+    background-color: #e2e0dd;
+    border-radius: 25px;
+    border: none;
+    color: #464343;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    right: -40px;
+    padding: 17px 70px;
+    border: none;
+    border-radius: 25px;
+    background-color: #00ff0d;
+    color: #0a0a0a;
+    width: 130px;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+ul {
+    position: absolute;
+    margin-top: -40px;
+    left: 650px;
+    padding: 10px;
+}
+
+ul li {
+    position: relative;
+    font-size: 40px;
+    list-style: none;
+    padding: 5px 5px 5px 35px;
+    cursor: pointer;
+}
+
+ul li::before {
+    content: '';
+    position: absolute;
+    height: 16px;
+    width: 16px;
+    border-radius: 50%;
+    background-image: url("/imagenes/uncheck.png");
+    background-size: cover;
+    background-position: center;
+    top: 50%;
+    left: 0px;
+    transform: translate(50%, -50%);
+}
+
+ul li.checked {
+    text-decoration: line-through;
+}
+
+ul li.checked::before {
+    background-image: url("/imagenes/check.png");
+    background-size: cover;
+    background-position: center;
+    top: 50%;
+    left: 0px;
+    transform: translate(50%, -50%);
+}
+
+span {
+    position: absolute;
+    font-size: 40px;
+    width: 25px;
+    height: 25px;
+    top: 50%;
+    right: -300px;
+    line-height: 21px;
+    transform: translate(250%, -50%);
+    padding-left: 4.5px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+

@@ -1,0 +1,45 @@
+* {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: aliceblue;
+}
+
+.Cronometro {
+    background-image: linear-gradient(rgba(0 ,0 ,0 , 0.7), rgba(0 ,0 ,0 , 0.7) ),
+    url(images/background.png);
+    max-width: 600px;
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 40px 0;
+    margin: 200px auto 0;
+    text-align: center;
+    color: white;
+}
+
+.Cronometro h1 {
+    letter-spacing: 6px;
+    font-size: 80px;
+    margin: 10px 0 60px;
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.Cronometro img{
+    width: 60px;
+    cursor: pointer;
+}
+
+.Cronometro img:nth-child(2){
+    width: 90px;
+}
